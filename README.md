@@ -2,10 +2,10 @@
 
 Founding engineer at Defyner · AI deployment and evaluation · Jersey → London
 
-AI will tell you the job is done whether it is or not. I build AI that does real work, and the tests that check what really happened.
+AI now does more work than anyone can check. I deploy it for some of the biggest international companies, and I engineer the evaluations that show what it really did.
 
 ## Deployed
-- Defyner, founding engineer: I deploy agentic infrastructure for some of the biggest international companies. Defyner is the brand engineering company: multi-agent systems that run on each client's own infrastructure, with governance and evaluation built in.
+- Defyner, founding engineer. Defyner is the brand engineering company: multi-agent systems that run on each client's own infrastructure, with governance and evaluation built in.
 - Helix Technologies, first hire: a travel platform whose agents plan and book trips by text or voice. I built its context, memory and routing layers, with a router over four specialist agents.
 
 ## Research
