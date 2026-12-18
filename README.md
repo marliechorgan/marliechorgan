@@ -9,7 +9,7 @@ I've navigated my way through each wave of AI: prompt engineering, context engin
 ### I deploy it
 
 - **Defyner**, founding engineer: I deploy agentic infrastructure for some of the biggest international companies. Defyner is the brand engineering company: multi-agent systems that run on each client's own infrastructure, with governance and evaluation built in.
-- **Helix Technologies**, first hire: a travel platform whose agents plan and book trips by text or voice. I built its context, memory and routing layers, with a router over four specialist agents. My trace query there caught a flag misconfiguration that let someone approve their own booking.
+- **Helix Technologies**, first hire: a travel platform whose agents plan and book trips by text or voice. I built its context, memory and routing layers, with a router over four specialist agents.
 - **ADHD Care Hub**, with Gus Fraser: [Best Real-World Solution, Digital Jersey AI Hackathon, Nov 2025](https://www.digital.je/news-events/digital-news/ai-hackathon-solving-island-challenges-through-ai).
 - **[claude-setup](https://github.com/marliechorgan/claude-setup)**: the Claude Code skills and agents I use for real work, each with tests or evals.
 - **[token-usage-graph](https://github.com/marliechorgan/token-usage-graph)**: counts and prices the token logs every AI coding tool leaves on your machine.
