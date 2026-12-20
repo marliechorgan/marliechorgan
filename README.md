@@ -17,7 +17,7 @@ I deploy agentic infrastructure inside some of the biggest international compani
 - [claude-safety-guards](https://github.com/marliechorgan/claude-safety-guards): guards that stop a coding agent wrecking your machine, scored on three outside benchmarks, with a public list of what still gets past them.
 - Contributions to [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai/pull/4311) and [ControlArena](https://github.com/UKGovernmentBEIS/control-arena/pull/891) (UK AI Security Institute) and [Every Eval Ever](https://github.com/evaleval/every_eval_ever/pull/298).
 - JerriAI: a bilingual voice agent for practising Jèrriais. [Best Working Prototype, Digital Jersey AI Hackathon](https://www.digital.je/news-events/digital-news/from-healthcare-to-transport-ai-hackathon-tackles-jerseys-biggest-challenges/).
-- Regional Burmese speech: I lead the AI modelling. Our model makes 16% fewer errors than Google's best on everyday conversation, and 42% fewer than its newest, from a £54 training run.
+- Regional Burmese speech: I lead the technical AI research. Our model is the best we know of in the world for regional conversational Burmese, with 16% fewer errors than Google's Chirp 2, the strongest system we tested.
 - [token-usage-graph](https://github.com/marliechorgan/token-usage-graph): counts what every AI coding tool on your machine spends. Mine: more than 280 billion tokens this year.
 
 Also a DJ and producer, as [Toasted](https://soundcloud.com/user-363640319).
