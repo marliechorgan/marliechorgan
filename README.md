@@ -2,7 +2,7 @@
 
 Founding engineer at Defyner · AI deployment and evaluation · Jersey → London
 
-AI now does more work than anyone can check. I deploy it for some of the biggest international companies, and I engineer the evaluations that show what it really did.
+I deploy agentic infrastructure inside some of the biggest international companies, and I engineer the evaluations behind it.
 
 ## Deployed
 - Defyner, founding engineer. Defyner is the brand engineering company: multi-agent systems that run on each client's own infrastructure, with governance and evaluation built in.
